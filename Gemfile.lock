@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    rack-auth-krb (0.0.8)
+    rack-auth-krb (0.2.1)
       gssapi
       rack
       rkerberos
@@ -9,8 +9,8 @@ PATH
 GEM
   remote: http://rubygems.org/
   specs:
-    async-rack (0.5.1)
-      rack (~> 1.1)
+    async-rack (0.4.0.1)
+      rack (>= 1.1.0)
     diff-lcs (1.1.3)
     em-synchrony (1.0.1)
       eventmachine (>= 1.0.0.beta.1)
@@ -35,9 +35,10 @@ GEM
       url_mount (~> 0.2.1)
     log4r (1.1.10)
     multi_json (1.3.4)
-    puma (1.3.0)
-      rack (~> 1.2)
-    rack (1.4.1)
+    nio4r (2.7.5)
+    puma (8.2.0)
+      nio4r (~> 2.0)
+    rack (2.2.26)
     rack-accept-media-types (0.9)
     rack-contrib (1.1.0)
       rack (>= 0.9.1)
