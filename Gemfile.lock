@@ -15,7 +15,7 @@ GEM
     em-synchrony (1.0.1)
       eventmachine (>= 1.0.0.beta.1)
     eventmachine (1.0.0.beta.4)
-    ffi (1.0.11)
+    ffi (1.9.24)
     goliath (0.9.4)
       async-rack
       em-synchrony (>= 1.0.0)
